@@ -5,28 +5,19 @@ using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
 
-class example
+class Example_task4
 {
     // ===== Фрагмент 1 =====
-    private void set_mode(bool mod)
-    {
-        if (mod == true)
-        {
-            label1.Enabled = true;  
-            button1.Enabled = true;
-            button2.Enabled = true;
-            button3.Enabled = false;
-            button4.Enabled = false;
-        }
-        else
-        {
-            label1.Enabled = false;
-            button1.Enabled = false;
-            button2.Enabled = false;
-            button3.Enabled = true;
-            button4.Enabled = true;
-        }
-    }
+
+    private void SetMode(bool mode)
+{
+    label1.Enabled = mode;
+    button1.Enabled = mode;
+    button2.Enabled = mode;
+    button3.Enabled = !mode;
+    button4.Enabled = !mode;
+}
+
 
     Label label1 = new Label();
     Button button1 = new Button();
@@ -81,17 +72,11 @@ class example
     }
 
     // ===== Фрагмент 7 =====
-    public void Toggle(bool flag)
-    {
-        if (flag == true)
-        {
-            flag = false;
-        }
-        else
-        {
-            flag = true;
-        }
-    }
+public bool Toggle(bool flag)
+{
+    return !flag;
+}
+
 
     // ===== Фрагмент 8 =====
     public int Multiply(int x, int y)
@@ -133,13 +118,12 @@ class example
     }
 
     // ===== Фрагмент 11 =====
-    public void ShowMessage(bool ok)
-    {
-        if (ok == true)
-        {
-            Console.WriteLine("OK");
-        }
-    }
+public void ShowMessage(bool ok)
+{
+    if (ok)
+        Console.WriteLine("OK");
+}
+
 
     // ===== Фрагмент 12 =====
     public int GetNumber()
@@ -170,13 +154,12 @@ class example
     }
 
     // ===== Фрагмент 15 =====
-    public void PrintIfTrue(bool flag)
-    {
-        if (flag == true)
-        {
-            Console.WriteLine("True");
-        }
-    }
+public void PrintIfTrue(bool flag)
+{
+    if (flag)
+        Console.WriteLine("True");
+}
+
 
     // ===== Фрагмент 16 =====
     public void PrintNumbers()
@@ -188,17 +171,11 @@ class example
     }
 
     // ===== Фрагмент 17 =====
-    public bool IsPositive(int x)
-    {
-        if (x > 0)
-        {
-            return true;
-        }
-        else
-        {
-            return false;
-        }
-    }
+public bool IsPositive(int x)
+{
+    return x > 0;
+}
+
 
     // ===== Фрагмент 18 =====
     public void PrintName(string name)
@@ -230,17 +207,11 @@ class example
     }
 
     // ===== Фрагмент 21 =====
-    public void ToggleCloud()
-    {
-        if (Game1.clou == true)
-        {
-            Game1.clou = false;
-        }
-        else
-        {
-            Game1.clou = true;
-        }
-    }
+public void ToggleCloud()
+{
+    Game1.clou = !Game1.clou;
+}
+
 }
 
 static class Game1
