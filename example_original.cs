@@ -49,17 +49,11 @@ public int Sum(int a, int b)
     }
 
     // ===== Фрагмент 5 =====
-    public void CheckString(string s)
-    {
-        if (s == "")
-        {
-            Console.WriteLine("Empty");
-        }
-        else
-        {
-            Console.WriteLine(s);
-        }
-    }
+public void CheckString(string s)
+{
+    Console.WriteLine(string.IsNullOrEmpty(s) ? "Empty" : s);
+}
+
 
     // ===== Фрагмент 6 =====
     public void PrintList(List<string> list)
@@ -85,17 +79,11 @@ public int Multiply(int x, int y)
 
 
     // ===== Фрагмент 9 =====
-    public void CheckAge(int age)
-    {
-        if (age >= 18)
-        {
-            Console.WriteLine("Adult");
-        }
-        if (age < 18)
-        {
-            Console.WriteLine("Child");
-        }
-    }
+public void CheckAge(int age)
+{
+    Console.WriteLine(age >= 18 ? "Adult" : "Child");
+}
+
 
     // ===== Фрагмент 10 =====
     public void PrintContacts(List<string> contacts)
@@ -131,17 +119,11 @@ public int GetNumber()
 
 
     // ===== Фрагмент 13 =====
-    public void Process(int a)
-    {
-        if (a > 0)
-        {
-            Console.WriteLine("Positive");
-        }
-        else
-        {
-            Console.WriteLine("Negative");
-        }
-    }
+public void Process(int a)
+{
+    Console.WriteLine(a > 0 ? "Positive" : "Negative");
+}
+
 
     // ===== Фрагмент 14 =====
 public int Square(int x)
@@ -191,17 +173,11 @@ public int Increment(int x)
 
 
     // ===== Фрагмент 20 =====
-    public void ShowStatus(int status)
-    {
-        if (status == 1)
-        {
-            Console.WriteLine("Active");
-        }
-        else
-        {
-            Console.WriteLine("Inactive");
-        }
-    }
+public void ShowStatus(int status)
+{
+    Console.WriteLine(status == 1 ? "Active" : "Inactive");
+}
+
 
     // ===== Фрагмент 21 =====
 public void ToggleCloud()
