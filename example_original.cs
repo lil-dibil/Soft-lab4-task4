@@ -3,21 +3,19 @@
 
 using System;
 using System.Collections.Generic;
-using System.Windows.Forms;
 
 class Example_task4
 {
     // ===== Фрагмент 1 =====
 
     private void SetMode(bool mode)
-{
-    label1.Enabled = mode;
-    button1.Enabled = mode;
-    button2.Enabled = mode;
-    button3.Enabled = !mode;
-    button4.Enabled = !mode;
-}
-
+    {
+        label1.Enabled = mode;
+        button1.Enabled = mode;
+        button2.Enabled = mode;
+        button3.Enabled = !mode;
+        button4.Enabled = !mode;
+    }
 
     Label label1 = new Label();
     Button button1 = new Button();
@@ -25,18 +23,19 @@ class Example_task4
     Button button3 = new Button();
     Button button4 = new Button();
 
+
     // ===== Фрагмент 2 =====
-public int GetValue()
-{
-    return 5;
-}
+    public int GetValue()
+    {
+        return 5;
+    }
 
 
     // ===== Фрагмент 3 =====
-public int Sum(int a, int b)
-{
-    return a + b;
-}
+    public int Sum(int a, int b)
+    {
+        return a + b;
+    }
 
 
     // ===== Фрагмент 4 =====
@@ -49,83 +48,83 @@ public int Sum(int a, int b)
     }
 
     // ===== Фрагмент 5 =====
-public void CheckString(string s)
-{
-    Console.WriteLine(string.IsNullOrEmpty(s) ? "Empty" : s);
-}
+    public void CheckString(string s)
+    {
+        Console.WriteLine(string.IsNullOrEmpty(s) ? "Empty" : s);
+    }
 
 
     // ===== Фрагмент 6 =====
-public void PrintList(List<string> list)
-{
-    foreach (var item in list)
-        Console.WriteLine(item);
-}
+    public void PrintList(List<string> list)
+    {
+        foreach (var item in list)
+            Console.WriteLine(item);
+    }
 
 
     // ===== Фрагмент 7 =====
-public bool Toggle(bool flag)
-{
-    return !flag;
-}
+    public bool Toggle(bool flag)
+    {
+        return !flag;
+    }
 
 
     // ===== Фрагмент 8 =====
-public int Multiply(int x, int y)
-{
-    return x * y;
-}
+    public int Multiply(int x, int y)
+    {
+        return x * y;
+    }
 
 
     // ===== Фрагмент 9 =====
-public void CheckAge(int age)
-{
-    Console.WriteLine(age >= 18 ? "Adult" : "Child");
-}
+    public void CheckAge(int age)
+    {
+        Console.WriteLine(age >= 18 ? "Adult" : "Child");
+    }
 
 
     // ===== Фрагмент 10 =====
-public void PrintContacts(List<string> contacts)
-{
-    Console.WriteLine(string.Join(";", contacts));
-}
+    public void PrintContacts(List<string> contacts)
+    {
+        Console.WriteLine(string.Join(";", contacts));
+    }
 
 
     // ===== Фрагмент 11 =====
-public void ShowMessage(bool ok)
-{
-    if (ok)
-        Console.WriteLine("OK");
-}
+    public void ShowMessage(bool ok)
+    {
+        if (ok)
+            Console.WriteLine("OK");
+    }
 
 
     // ===== Фрагмент 12 =====
-public int GetNumber()
-{
-    return 10;
-}
+    public int GetNumber()
+    {
+        return 10;
+    }
 
 
     // ===== Фрагмент 13 =====
-public void Process(int a)
-{
-    Console.WriteLine(a > 0 ? "Positive" : "Negative");
-}
+    public void Process(int a)
+    {
+        Console.WriteLine(a > 0 ? "Positive" : "Negative");
+    }
 
 
     // ===== Фрагмент 14 =====
-public int Square(int x)
-{
-    return x * x;
-}
+    public int Square(int x)
+    {
+        return x * x;
+    }
 
 
     // ===== Фрагмент 15 =====
-public void PrintIfTrue(bool flag)
-{
-    if (flag)
-        Console.WriteLine("True");
-}
+    public void PrintIfTrue(bool flag)
+    {
+        if (flag)
+            Console.WriteLine("True");
+    }
 
 
     // ===== Фрагмент 16 =====
@@ -138,39 +137,39 @@ public void PrintIfTrue(bool flag)
     }
 
     // ===== Фрагмент 17 =====
-public bool IsPositive(int x)
-{
-    return x > 0;
-}
+    public bool IsPositive(int x)
+    {
+        return x > 0;
+    }
 
 
     // ===== Фрагмент 18 =====
-public void PrintName(string name)
-{
-    if (!string.IsNullOrEmpty(name))
-        Console.WriteLine(name);
-}
+    public void PrintName(string name)
+    {
+        if (!string.IsNullOrEmpty(name))
+            Console.WriteLine(name);
+    }
 
 
     // ===== Фрагмент 19 =====
-public int Increment(int x)
-{
-    return x + 1;
-}
+    public int Increment(int x)
+    {
+        return x + 1;
+    }
 
 
     // ===== Фрагмент 20 =====
-public void ShowStatus(int status)
-{
-    Console.WriteLine(status == 1 ? "Active" : "Inactive");
-}
+    public void ShowStatus(int status)
+    {
+        Console.WriteLine(status == 1 ? "Active" : "Inactive");
+    }
 
 
     // ===== Фрагмент 21 =====
-public void ToggleCloud()
-{
-    Game1.clou = !Game1.clou;
-}
+    public void ToggleCloud()
+    {
+        Game1.clou = !Game1.clou;
+    }
 
 }
 
