@@ -26,19 +26,18 @@ class Example_task4
     Button button4 = new Button();
 
     // ===== Фрагмент 2 =====
-    public int GetValue()
-    {
-        int a = 5;
-        return a;
-    }
+public int GetValue()
+{
+    return 5;
+}
+
 
     // ===== Фрагмент 3 =====
-    public int Sum(int a, int b)
-    {
-        int result = 0;
-        result = a + b;
-        return result;
-    }
+public int Sum(int a, int b)
+{
+    return a + b;
+}
+
 
     // ===== Фрагмент 4 =====
     public void PrintText(string text)
@@ -79,12 +78,11 @@ public bool Toggle(bool flag)
 
 
     // ===== Фрагмент 8 =====
-    public int Multiply(int x, int y)
-    {
-        int res = 1;
-        res = x * y;
-        return res;
-    }
+public int Multiply(int x, int y)
+{
+    return x * y;
+}
+
 
     // ===== Фрагмент 9 =====
     public void CheckAge(int age)
@@ -126,11 +124,11 @@ public void ShowMessage(bool ok)
 
 
     // ===== Фрагмент 12 =====
-    public int GetNumber()
-    {
-        int x = 10;
-        return x;
-    }
+public int GetNumber()
+{
+    return 10;
+}
+
 
     // ===== Фрагмент 13 =====
     public void Process(int a)
@@ -146,12 +144,11 @@ public void ShowMessage(bool ok)
     }
 
     // ===== Фрагмент 14 =====
-    public int Square(int x)
-    {
-        int result;
-        result = x * x;
-        return result;
-    }
+public int Square(int x)
+{
+    return x * x;
+}
+
 
     // ===== Фрагмент 15 =====
 public void PrintIfTrue(bool flag)
@@ -187,11 +184,11 @@ public bool IsPositive(int x)
     }
 
     // ===== Фрагмент 19 =====
-    public int Increment(int x)
-    {
-        x = x + 1;
-        return x;
-    }
+public int Increment(int x)
+{
+    return x + 1;
+}
+
 
     // ===== Фрагмент 20 =====
     public void ShowStatus(int status)
