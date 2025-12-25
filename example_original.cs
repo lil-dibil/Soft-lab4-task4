@@ -56,13 +56,12 @@ public void CheckString(string s)
 
 
     // ===== Фрагмент 6 =====
-    public void PrintList(List<string> list)
-    {
-        for (int i = 0; i < list.Count; i++)
-        {
-            Console.WriteLine(list[i]);
-        }
-    }
+public void PrintList(List<string> list)
+{
+    foreach (var item in list)
+        Console.WriteLine(item);
+}
+
 
     // ===== Фрагмент 7 =====
 public bool Toggle(bool flag)
@@ -86,22 +85,11 @@ public void CheckAge(int age)
 
 
     // ===== Фрагмент 10 =====
-    public void PrintContacts(List<string> contacts)
-    {
-        bool first = true;
-        string txtContacts = "";
+public void PrintContacts(List<string> contacts)
+{
+    Console.WriteLine(string.Join(";", contacts));
+}
 
-        foreach (string contact in contacts)
-        {
-            if (first != true)
-                txtContacts += ";";
-            first = false;
-
-            txtContacts += contact;
-        }
-
-        Console.WriteLine(txtContacts);
-    }
 
     // ===== Фрагмент 11 =====
 public void ShowMessage(bool ok)
@@ -157,13 +145,12 @@ public bool IsPositive(int x)
 
 
     // ===== Фрагмент 18 =====
-    public void PrintName(string name)
-    {
-        if (name != null)
-        {
-            Console.WriteLine(name);
-        }
-    }
+public void PrintName(string name)
+{
+    if (!string.IsNullOrEmpty(name))
+        Console.WriteLine(name);
+}
+
 
     // ===== Фрагмент 19 =====
 public int Increment(int x)
